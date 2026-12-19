@@ -24,3 +24,10 @@ The dashboard allows users to examine vehicle listing duration, compare advertis
 4. Launch the application:
 
    python -m streamlit run app.py
+
+5. Open http://localhost:10000 in your browser.
+
+## Live Dashboard
+
+Access the deployed application here:
+https://vehicles-dashboard-f8bz.onrender.com
